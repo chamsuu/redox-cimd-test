@@ -1,1 +1,16 @@
-hello
+{
+ "client_id": "https://raw.githubusercontent.com/chamsuu/redox-cimd-test/main/cimd1.json",
+ "client_name": "RE21-RE21K5623-alpha",
+ "redirect_uris": [
+  "https://10x.redoxengine.com/login-callback"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "token_endpoint_auth_method": "client_secret_basic",
+ "logo_uri": "https://RE21K5623.oast.pro/LOGO",
+ "scope": "openid-RE21K5623"
+}
